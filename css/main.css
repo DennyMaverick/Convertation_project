@@ -1472,16 +1472,16 @@ template {
   -webkit-box-pack: center;
       -ms-flex-pack: center;
           justify-content: center;
-  width: 80px;
-  height: 80px;
-  margin-bottom: 28px;
-  border-radius: 22px;
+  width: 60px;
+  height: 60px;
+  margin-bottom: 17px;
+  border-radius: 10px;
   -webkit-box-shadow: 0 0 25px rgba(76, 191, 204, 0.12);
           box-shadow: 0 0 25px rgba(76, 191, 204, 0.12);
 }
 .orientation-lock__icon svg {
-  width: 42px;
-  height: 42px;
+  width: 32px;
+  height: 32px;
 }
 .orientation-lock__icon--light {
   border: 1px solid rgba(255, 255, 255, 0.6);
@@ -1494,13 +1494,13 @@ template {
 .orientation-lock__title {
   margin-bottom: 12px;
   color: #fff;
-  font-size: 22px;
+  font-size: 17px;
   font-weight: 600;
 }
 .orientation-lock__description {
   max-width: 300px;
   color: #fff;
-  font-size: 15px;
+  font-size: 12px;
   line-height: 1.6;
 }
 .orientation-lock--light::after {
