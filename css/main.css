@@ -1989,9 +1989,12 @@ input[type=number]:focus {
     font-size: 16px;
   }
   .convert-form__title {
-    font-size: 35px;
+    font-size: 28px;
     margin-top: 90px;
     padding: 0;
+  }
+  .convert-form__subtitle {
+    font-size: 12px;
   }
   .convert-form__input {
     max-width: 120px;
@@ -2089,7 +2092,7 @@ input[type=number]:focus {
     font-size: 13px;
   }
   .convert-form__title {
-    font-size: 27px;
+    font-size: 25px;
   }
   .convert-form__subtitle {
     font-size: 11px;
@@ -2178,7 +2181,7 @@ input[type=number]:focus {
     margin-bottom: 9px;
   }
   .convert-form__title {
-    font-size: 25px;
+    font-size: 22px;
   }
   .convert-form__subtitle {
     font-size: 10px;
